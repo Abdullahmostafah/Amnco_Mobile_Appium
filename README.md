@@ -165,3 +165,8 @@ Please ensure your code follows the project’s coding standards and includes re
 Abdullah Mostafa
 
 GitHub: @Abdullahmostafah
+
+## How to run
+
+1. Start the Appium server and connect an Android emulator or device.
+2. Run: `mvn test`
